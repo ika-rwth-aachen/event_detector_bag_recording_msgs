@@ -5,10 +5,9 @@
   <name>event_detector_bag_recording_msgs</name>
   <version>1.0.0</version>
   <description>Interfaces for trigger message sent to event_detector_bag_recording</description>
-  <license>Apache-2.0</license>
+  <license>MIT</license>
 
   <maintainer email="lukas.zanger@rwth-aachen.de">Lukas Zanger</maintainer>
-
   <author email="lukas.zanger@rwth-aachen.de">Lukas Zanger</author>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
